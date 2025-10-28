@@ -2,9 +2,12 @@
 # TEAM 4
 
 Activity 1
-SI.NO Functions from User Perspective                               Functions from Designer perspective
-1. Transform car mode to robot mode and vice versa                   Selecting the correct material for the bot
-2. It is able to control with remote                                 Auto stopped if obstacle sensed during movement
+
+
+
+SI.NO Functions from User Perspective                                                    Functions from Designer perspective
+1. Transform car mode to robot mode and vice versa                                       Selecting the correct material for the bot
+2. It is able to control with remote                                                     Auto stopped if obstacle sensed during movement
 3. Drive car forward, backward and left, right
 4. App control via smartphone and via remote control, or joystick
 5. Integrating LED lights
