@@ -52,5 +52,7 @@
 |            | Portability     | 0              | Datum                                                             |
 |            | Cost-effective  | 0              | Datum                                                             |
 
-![concept2](https://github.com/user-attachments/assets/e750777b-0514-47cd-ae03-1876a7f0bef0)
+!
+<img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/4afb7507-e8df-446f-91c8-1a355a04410a" />
+
 
