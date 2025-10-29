@@ -15,3 +15,15 @@
 | 8 |                         | Designing transformation mechanics |
 | 9 |                        | Driving mode with race functions |
 | 10 |                      | Bot senses obstacles |
+
+# Activity 3 – Morphological Chart
+
+| Serial No. | Subfunctions               | Means 1                      | Means 2                     | Means 3                | Means 4                     |
+|-----------:|---------------------------|-----------------------------|----------------------------|-----------------------|----------------------------|
+| 1          | Power supply              | Battery (Lithium-ion)       | Fuel Cell                  | Solar Panel           | External Power Supply      |
+| 2          | Movement                  | Electric Motors with Wheels | Track-based Movement       | Legged Locomotion     | Magnetically Propelled     |
+| 3          | Transformation Mechanism  | Mechanical Linkages         | Rotating Joints            | Folding Arms          | Magnetically Actuated      |
+| 4          | Control                    | Remote Control              | Autonomous AI             | Voice Command         | Smartphone App Control     |
+| 5          | Sensing                   | Camera                      | Infrared Sensors           | Ultrasonic Sensors    | Touch Sensors              |
+| 6          | Material                  | Cardboard                   | Plastic                    | Metal                 | Wood                       |
+| 7          | Indication                | Light Indication            | Sound Indication           | Digital Display       | —                          |
