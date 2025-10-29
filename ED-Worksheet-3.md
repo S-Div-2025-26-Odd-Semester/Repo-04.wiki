@@ -51,3 +51,6 @@
 |            | Easy to use     | 0              | Datum                                                             |
 |            | Portability     | 0              | Datum                                                             |
 |            | Cost-effective  | 0              | Datum                                                             |
+
+![concept2](https://github.com/user-attachments/assets/e750777b-0514-47cd-ae03-1876a7f0bef0)
+
