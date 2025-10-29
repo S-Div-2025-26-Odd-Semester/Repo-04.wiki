@@ -1,262 +1,53 @@
-<!DOCTYPE html>
-<html>
-<head>
+## Task 1 — Assign Weights to the Objectives
 
-</head>
-<body>
+### Objective Weights
 
-  <h2 style="color: #ff9900;">Task 1- Assign weights to the objectives</h2>
+| Objectives       | Weights |
+|-----------------|---------|
+| Transformation  | 7       |
+| Easy to use     | 8       |
+| Portability     | 7       |
+| Cost-effective  | 7       |
 
-  <table class="top-table">
-    <thead>
-      <tr>
-        <th>Objectives</th>
-        <th>Weights</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="text-align: left;">Transformation</td>
-        <td>7</td>
-      </tr>
-      <tr>
-        <td style="text-align: left;">Easy to use</td>
-        <td>8</td>
-      </tr>
-      <tr>
-        <td style="text-align: left;">Portability</td>
-        <td>7</td>
-      </tr>
-      <tr>
-        <td style="text-align: left;">Cost-effective</td>
-        <td>7</td>
-      </tr>
-      <tr>
-        <td></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
+---
 
-  <table class="bottom-table">
-    <thead>
-      <tr>
-        <th>Design Objectives</th>
-        <th>Weights</th>
-        <th>Design 1</th>
-        <th>Design 2</th>
-        <th>Design 3</th>
-        <th>Design 4</th>
-        <th>Design 5</th>
-        <th>Design 6</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Transformation</td>
-        <td>7</td>
-        <td>+</td>
-        <td>-</td>
-        <td>+</td>
-        <td>++</td>
-        <td>-</td>
-        <td class="datum-cell">Datum</td>
-      </tr>
-      <tr>
-        <td>Easy to use</td>
-        <td>8</td>
-        <td>-</td>
-        <td>+</td>
-        <td>-</td>
-        <td>-</td>
-        <td>-</td>
-        <td class="datum-cell">Datum</td>
-      </tr>
-      <tr>
-        <td>Portability</td>
-        <td>7</td>
-        <td>-</td>
-        <td>0</td>
-        <td>0</td>
-        <td>0</td>
-        <td>0</td>
-        <td class="datum-cell">Datum</td>
-      </tr>
-      <tr>
-        <td>Cost-effective</td>
-        <td>7</td>
-        <td>-</td>
-        <td>--</td>
-        <td>-</td>
-        <td>-</td>
-        <td>--</td>
-        <td class="datum-cell">Datum</td>
-      </tr>
-      <tr class="score-plus">
-        <td colspan="2">Score(+)</td>
-        <td>7</td>
-        <td>8</td>
-        <td>7</td>
-        <td>14</td>
-        <td>0</td>
-        <td>0</td>
-      </tr>
-      <tr class="score-minus">
-        <td colspan="2">Score(-)</td>
-        <td>15</td>
-        <td>21</td>
-        <td>22</td>
-        <td>15</td>
-        <td>30</td>
-        <td>0</td>
-      </tr>
-      <tr class="total-row">
-        <td colspan="2">Total</td>
-        <td>-8</td>
-        <td>-13</td>
-        <td>-15</td>
-        <td>-1</td>
-        <td>-30</td>
-        <td>0</td>
-      </tr>
-    </tbody>
-  </table>
-<table class="bottom-table">
-<tbody>
-      <tr>
-        <td class="design-number" rowspan="4">1</td>
-        <td class="objective-cell">Transformation</td>
-        <td class="data-cell">7</td>
-        <td class="data-cell">Easy to transform</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Easy to use</td>
-        <td class="data-cell">-8</td>
-        <td class="data-cell">Not so easy to move</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Portability</td>
-        <td class="data-cell">0</td>
-        <td class="data-cell">Same as datum</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Cost-effective</td>
-        <td class="data-cell">-7</td>
-        <td class="data-cell">It will cost more to get solar panel than datum</td>
-      </tr>
+### Weighted Score Comparison for Design Options
 
-      <tr>
-        <td class="design-number" rowspan="4">2</td>
-        <td class="objective-cell">Transformation</td>
-        <td class="data-cell">-7</td>
-        <td class="data-cell">Not easy to transform</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Easy to use</td>
-        <td class="data-cell">8</td>
-        <td class="data-cell">Easier to use as it has autonomous AI with voice command</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Portability</td>
-        <td class="data-cell">0</td>
-        <td class="data-cell">Same as datum</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Cost-effective</td>
-        <td class="data-cell">-14</td>
-        <td class="data-cell">it costs a lot than datum</td>
-      </tr>
+| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 | Design 6 |
+|------------------|:-------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
+| Transformation   | 7       | +        | +        | +        | ++       | -        | Datum    |
+| Easy to use      | 8       | -        | +        | -        | -        | --       | Datum    |
+| Portability      | 7       | 0        | 0        | 0        | 0        | 0        | Datum    |
+| Cost-effective   | 7       | -        | --       | --       | -        | --       | Datum    |
+| **Score (+)**     | —       | 7        | 8        | 7        | 14       | 0        | 0        |
+| **Score (-)**     | —       | 15       | 21       | 22       | 15       | 30       | 0        |
+| **Total**         | —       | **-8**   | **-13**  | **-15**  | **-1**   | **-30**  | **0**    |
 
-      <tr>
-        <td class="design-number" rowspan="4">3</td>
-        <td class="objective-cell">Transformation</td>
-        <td class="data-cell">7</td>
-        <td class="data-cell">Easy to transform</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Easy to use</td>
-        <td class="data-cell">-8</td>
-        <td class="data-cell">Not so easy to move</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Portability</td>
-        <td class="data-cell">0</td>
-        <td class="data-cell">Same as datum</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Cost-effective</td>
-        <td class="data-cell">-14</td>
-        <td class="data-cell">it costs a lot than datum</td>
-      </tr>
+## Task 3: Justification for the Scores Given
 
-      <tr>
-        <td class="design-number" rowspan="4">4</td>
-        <td class="objective-cell">Transformation</td>
-        <td class="data-cell">14</td>
-        <td class="data-cell">Very easy to transform</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Easy to use</td>
-        <td class="data-cell">-8</td>
-        <td class="data-cell">Not easy to use</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Portability</td>
-        <td class="data-cell">0</td>
-        <td class="data-cell">Same as datum</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Cost-effective</td>
-        <td class="data-cell">-7</td>
-        <td class="data-cell">The costs are more than datum</td>
-      </tr>
-
-      <tr>
-        <td class="design-number" rowspan="4">5</td>
-        <td class="objective-cell">Transformation</td>
-        <td class="data-cell">-7</td>
-        <td class="data-cell">Not easy to transform</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Ease of use</td>
-        <td class="data-cell">-16</td>
-        <td class="data-cell">Very hard to use is based no leged motion</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Portability</td>
-        <td class="data-cell">0</td>
-        <td class="data-cell">Same as datum</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Cost-effective</td>
-        <td class="data-cell">-14</td>
-        <td class="data-cell">Less than datum</td>
-      </tr>
-
-      <tr>
-        <td class="design-number" rowspan="4">6</td>
-        <td class="objective-cell">Transformation</td>
-        <td class="data-cell">0</td>
-        <td class="data-cell">Datum</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Easy to use</td>
-        <td class="data-cell">0</td>
-        <td class="data-cell">Datum</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Portability</td>
-        <td class="data-cell">0</td>
-        <td class="data-cell">Datum</td>
-      </tr>
-      <tr>
-        <td class="objective-cell">Cost-effective</td>
-        <td class="data-cell">0</td>
-        <td class="data-cell">Datum</td>
-      </tr>
-
-    </tbody>
-  </table>
-</body>
-</html>
-
+| Design No. | Objective        | Score Allocated | Justification for the Score                                       |
+|------------|-----------------|----------------|-------------------------------------------------------------------|
+| *1*      | Transformation  | 7              | Easy to transform                                                 |
+|            | Easy to use     | -8             | Not so easy to move                                               |
+|            | Portability     | 0              | Same as datum                                                     |
+|            | Cost-effective  | -7             | It will cost more to get solar panel than datum                  |
+| *2*      | Transformation  | -7             | Not easy to transform                                             |
+|            | Easy to use     | 8              | Easier to use as it has autonomous AI with voice command         |
+|            | Portability     | 0              | Same as datum                                                     |
+|            | Cost-effective  | -14            | It costs a lot more than datum                                    |
+| *3*      | Transformation  | 7              | Easy to transform                                                 |
+|            | Easy to use     | -8             | Not so easy to move                                               |
+|            | Portability     | 0              | Same as datum                                                     |
+|            | Cost-effective  | -14            | It costs a lot more than datum                                    |
+| *4*      | Transformation  | 14             | Very easy to transform                                            |
+|            | Easy to use     | -8             | Not easy to use                                                   |
+|            | Portability     | 0              | Same as datum                                                     |
+|            | Cost-effective  | -7             | Costs are more than datum                                         |
+| *5*      | Transformation  | -7             | Not easy to transform                                             |
+|            | Easy to use     | -16            | Very hard to use as it is based on legged motion                  |
+|            | Portability     | 0              | Same as datum                                                     |
+|            | Cost-effective  | -14            | Less than datum                                                   |
+| *6*      | Transformation  | 0              | Datum                                                             |
+|            | Easy to use     | 0              | Datum                                                             |
+|            | Portability     | 0              | Datum                                                             |
+|            | Cost-effective  | 0              | Datum                                                             |
