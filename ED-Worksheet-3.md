@@ -52,7 +52,15 @@
 |            | Portability     | 0              | Datum                                                             |
 |            | Cost-effective  | 0              | Datum                                                             |
 
-!
-<img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/4afb7507-e8df-446f-91c8-1a355a04410a" />
+# concept1
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/28651583-0b48-4cf0-8fa8-0bd013eeb3b8" />
+# concept2
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/29b6580d-be04-491e-ae6a-c7d4322fe110" />
+![concept3](https://github.com/user-attachments/assets/c4a56af9-1f8a-493b-b8a9-0d2b52b60a38)
+![concept4](https://github.com/user-attachments/assets/ddef0f52-82d6-43a0-b682-2552cfa68532)
+![concept5](https://github.com/user-attachments/assets/76bfec5b-025c-432c-b8ef-e321135c32b1)
+![concept6](https://github.com/user-attachments/assets/1af45f63-6500-4b53-b952-d6a53b3d4fe0)
+
+
 
 
