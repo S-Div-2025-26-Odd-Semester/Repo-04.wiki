@@ -33,7 +33,7 @@
 | 29 | Moves arms while in robot mode | yes | | Yes | |
 | 30 | The battery should last for a reasonable time. | yes | Yes | | |
 
-Problem Definition
+## Problem Definition
 
 "The primary objective of the Transformer Car Robot is to design and develop a robotic car that can transform between vehicle and robot modes efficiently while being safe, portable, and cost-effective. The robot should be remotely controllable through features such as a smartphone app or a dedicated remote control.
 
